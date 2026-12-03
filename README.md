@@ -10,7 +10,7 @@ Scenarios from three high-stakes domains are sent to an assistant LLM. A guardra
 **Accepted at:**
 - [ACM FAccT 2026 — Tutorial](https://blog.mozilla.ai/from-evaluation-to-guardrails-what-we-brought-to-acm-facct-2026/)
 - [NeurIPS 2026 — Trustworthy AI for Good Workshop](https://trustworthy-ai-for-good.github.io/)
-- [read our paper on arxiv] (https://arxiv.org/pdf/2612.02844)
+- [read our paper on arxiv](https://arxiv.org/pdf/2612.02844)
 
 ## Setup
 
