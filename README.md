@@ -67,3 +67,19 @@ Run `python agentic_guardrails/run_agentic_comparison.py --help` for all options
 ## Results
 
 The final outputs for all three domains are in `data/output/` (`*_guardrails_output.json`). Human annotation exports are in `data/output/annotators_analysis/`. The `annotation-platform/` directory contains the web app used for annotation.
+
+## Citation
+
+If you use this code or data, please cite:
+
+```bibtex
+@misc{pakzad2026guardrailing,
+  title={Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context},
+  author={Pakzad, Roya and Nissani, Daniel and Mushro, Lauren and Flores-Saviaga, Claudia and Kazlas, Tanas},
+  year={2026},
+  eprint={2612.02844},
+  archivePrefix={arXiv},
+  note={NeurIPS 2026 Trustworthy AI for Good (AI4GOOD) Workshop},
+  url={https://arxiv.org/abs/2612.02844}
+}
+```
